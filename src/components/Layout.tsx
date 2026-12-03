@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 import Navbar from './Navbar'
 import { Footer } from './layout/Footer'
 import { StickyMobileCTA } from './shared/StickyMobileCTA'
-import { RestaurantBookingButton } from './shared/RestaurantBookingButton'
 import { CookieBanner } from './shared/CookieBanner'
 import type { SiteSettings } from '@/lib/settings'
 
@@ -19,7 +18,6 @@ export default function Layout({ children, settings }: { children: React.ReactNo
       </main>
       {!isStudio && <Footer settings={settings} />}
       {!isStudio && <StickyMobileCTA playtomicUrl={settings.playtomicUrl} />}
-      {!isStudio && <RestaurantBookingButton />}
       {!isStudio && <CookieBanner />}
     </div>
   )
